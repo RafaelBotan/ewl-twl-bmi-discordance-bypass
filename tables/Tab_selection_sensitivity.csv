@@ -1,0 +1,6 @@
+﻿Analysis,OR per 5 kg/m²,95% CI
+Complete-case (validation cohort),2.8,2.27-3.46
+"IPW (post-hoc, audit-motivated)",2.65,2.17-3.48
+MNAR — missing assumed concordant,1.6,-
+MNAR — missing discordant where algebraically feasible,3.19,-
+MNAR — adversarial (algebra-constrained),0.45,-

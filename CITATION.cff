@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or results, please cite the manuscript."
+title: "Baseline BMI and discordant weight-loss classification after gastric bypass"
+authors:
+  - family-names: Botan
+    given-names: Rafael de Negreiros
+  - family-names: Arruda
+    given-names: Sergio
+  - family-names: Galvao
+    given-names: Rafael Oliveira
+  - family-names: Contreiras
+    given-names: Larissa Bevilaqua Sampaio
+  - family-names: Rangel
+    given-names: Erika Bevilaqua
+repository-code: "https://github.com/RafaelBotan/ewl-twl-bmi-discordance-bypass"
+license: MIT

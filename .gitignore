@@ -1,0 +1,9 @@
+# NUNCA versionar dados individuais / PHI
+*.xlsx
+*_PHI*
+*AUDITORIA_PESO_GALVAO.csv
+SUPER_BASE*.csv
+RAFAEL_GALVAO*.csv
+MEGA_BASE*.csv
+__pycache__/
+*.pyc
